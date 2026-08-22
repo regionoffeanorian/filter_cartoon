@@ -1,0 +1,3 @@
+-keepclasseswithmembernames,includedescriptorclasses class com.sec.android.mimage.photoretouching.jni.Engine {
+    native <methods>;
+}
