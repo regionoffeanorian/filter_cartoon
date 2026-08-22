@@ -23,7 +23,7 @@
 
 * ## APK 다운로드
 
-[**⬇️ filcart.apk 바로 다운로드**](https://github.com/regionoffeanorian/filter_cartoon/releases/latest/download/filcart.apk)
+[**filcart.apk**](https://github.com/regionoffeanorian/filter_cartoon/releases/latest/download/filcart.apk)
 
 ## 안내
 
