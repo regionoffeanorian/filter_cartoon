@@ -21,6 +21,10 @@
 * Android 8.0 이상
 * Galaxy 기기 기준으로 제작 및 테스트
 
+* ## APK 다운로드
+
+[**⬇️ filcart.apk 바로 다운로드**](https://github.com/regionoffeanorian/filter_cartoon/releases/latest/download/filcart.apk)
+
 ## 안내
 
 Filcart는 Galaxy 업데이트 이후 기본 포토 에디터에서 사라진 카툰 필터 기능을 다시 사용할 수 있도록 제작한 개인 프로젝트입니다.
