@@ -25,7 +25,7 @@
 
 ## APK 다운로드
 
-* [**filcart.apk**](https://github.com/regionoffeanorian/filter_cartoon/releases/latest/download/filcart.apk)
+* [**Filcart v1.0.0 APK**](https://github.com/regionoffeanorian/filter_cartoon/releases/download/v1.0.0/filcart.apk)
 
 ## 버전 정보
 
